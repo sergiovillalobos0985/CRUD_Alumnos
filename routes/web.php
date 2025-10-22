@@ -4,6 +4,11 @@ use Illuminate\Support\Facades\Route;
 use Laravel\Fortify\Features;
 use Livewire\Volt\Volt;
 
+use App\Http\Controllers\AlumnoController;
+//use Illuminate\Support\Facades\Route;
+
+Route::resource('alumnos', AlumnoController::class);
+
 Route::get('/', function () {
     return view('welcome');
 })->name('home');
